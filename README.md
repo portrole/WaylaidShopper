@@ -10,8 +10,10 @@ WoW Forever has 30 Waylaid Crates in four tiers: Apprentice (level 10), Journeym
 Artisan (level 35), across seven types: Herbs, Ore, Ingots, Textiles, Fabrics, Curiosities and Parts. Each crate
 lists several bundles, and **any one bundle fills it**. The filled crate becomes a Sealed crate that you turn in for
 Merchant's Favor: Alliance to Marcy Baker at Three Corners (Redridge), Horde to Dokimi west of the Crossroads (Barrens).
-White crates pay 5 / 10 / 15 Favor (Apprentice / Journeyman / Expert) and green crates pay double. Artisan values are
-an estimate (20 / 40) until confirmed.
+White crates (Herbs, Ore, Textiles, Curiosities) pay 5 / 10 / 15 / 20 Favor (Apprentice / Journeyman / Expert / Artisan) and
+green crates (Fabrics, Ingots, Parts) pay double. Crate data matches the game client as of build 1.60.1.71346
+(9 December 2026): the 8 December hotfixes did not change any crate contents, counts, levels or Favor.
+One-time quests also pay Favor (Shipping Label 50, You're Hired! 25, Special Deliveries 30); they are not counted in the plans.
 
 ## Use
 1. Scan the AH with Auctionator (a full scan, or search the materials).
@@ -84,6 +86,6 @@ Money: `1g20s5c`, `50g`, `120s`, `75c`, or a plain number of gold (`0.5` = 50s).
 from the game client. A saved copy of the page is in `tools/`. Material IDs were checked against QuestieDB 1.1.6
 (Forever). To regenerate:
 ```
-python3 tools/parse_foreverdiff.py tools/source_foreverdiff_2026-11-25.html > tools/crates.json
+python3 tools/parse_foreverdiff.py tools/source_foreverdiff_2026-12-12.html > tools/crates.json
 python3 tools/gen_cratedata.py tools/crates.json
 ```

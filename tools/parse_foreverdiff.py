@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Parse foreverdiff.com/waylaid-crates/ (client-data read of build 1.60.1.71091) into crates.json.
+"""Parse foreverdiff.com/waylaid-crates/ (client-data read of build 1.60.1.71346) into crates.json.
 Usage: python3 parse_foreverdiff.py foreverdiff.html > crates.json"""
 import re, sys, json, html
 t = open(sys.argv[1], encoding='utf-8').read()

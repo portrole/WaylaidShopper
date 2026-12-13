@@ -1,5 +1,18 @@
 # Changelog
 
+## v0.2.6
+
+_2026-12-12_
+
+- Crate data re-read from the game client (ForeverDiff, build 1.60.1.71346, 9 December 2026), after the 8 December
+  hotfixes. All 30 crates, their bundles, counts, levels and item IDs are unchanged from build 1.60.1.71091.
+- Artisan crates are no longer marked as an estimate: Wowhead's quest data for the Sealed Artisan Crate turn-in lists
+  40 Merchant's Favor (crafted) and the white tier 20. The "~" mark and "(estimate)" no longer show on any crate.
+- Docs: the 8 December hotfix changed things the add-on does not plan around: Craftsman's Writs became one-time quests,
+  two new camp quests (You're Hired!, Special Deliveries) and the Shipping Label pay a one-time 105 Favor in total, and a bug
+  that made Wool Cloth, Silk Cloth, Mageweave Cloth, Runecloth and Gold Power Core crates seal as a lower tier was fixed
+  (they now pay the intended Favor, the same values the add-on already used).
+
 ## v0.2.5
 
 _2026-11-25_

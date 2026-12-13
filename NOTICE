@@ -8,9 +8,10 @@ WARRANTY. See the LICENSE file for the full license text.
 Data credits:
 - The Waylaid Crate list (crates, fill bundles, counts, levels, quality) in
   CrateData.lua was compiled from ForeverDiff (https://foreverdiff.com/waylaid-crates/),
-  which reads it from the WoW Forever client (build 1.60.1.71091, 2026-11-25).
+  which reads it from the WoW Forever client (build 1.60.1.71346, 2026-12-12).
 - Material item IDs were cross-checked against item names in QuestieDB
   (https://github.com/Questie/QuestieDB) 1.1.6, Forever flavor, commit 4377c981ac.
-- Merchant's Favor values are community reports (zockify.com, games.gg).
+- Merchant's Favor values: Wowhead quest data (A Sealed Crate, https://www.wowhead.com/forever/quest=91907/a-sealed-crate)
+  and community reports (zockify.com, games.gg, bald.gg).
 World of Warcraft is a trademark of Blizzard Entertainment, Inc. This add-on is
 not affiliated with or endorsed by Blizzard, Auctionator, ForeverDiff or Questie.

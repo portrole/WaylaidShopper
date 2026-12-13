@@ -3,7 +3,7 @@
 local ADDON, WS = ...
 WS = WS or {}
 _G.WaylaidShopper = WS
-WS.version = "0.2.5"
+WS.version = "0.2.6"
 WS.CALLER = "WaylaidShopper"
 WS.LIST_NAME = "Waylaid Shopper"
 
